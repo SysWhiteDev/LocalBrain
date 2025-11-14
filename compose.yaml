@@ -1,0 +1,9 @@
+services:
+  worker:
+    container_name: "localbrain_worker"
+    build: .
+    env_file:
+      - .env
+    volumes:
+      - "./docker_data/lb_data:/lb_data:rw"
+    network_mode: host

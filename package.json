@@ -1,0 +1,30 @@
+{
+  "name": "client",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/uuid": "^11.0.0"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "scripts": {
+    "start": "bun run index.ts",
+    "dev": "bun run --watch index.ts",
+    "db": "bunx prisma db push",
+    "postinstall": "bunx nodejs-whisper download"
+  },
+  "dependencies": {
+    "@prisma/client": "^6.17.1",
+    "nodejs-whisper": "^0.2.9",
+    "ollama": "^0.6.0",
+    "prisma": "^6.17.1",
+    "socket.io": "^4.8.1",
+    "socket.io-client": "^4.8.1",
+    "systeminformation": "^5.27.11",
+    "unique-username-generator": "^1.5.1",
+    "uuid": "^13.0.0"
+  }
+}
