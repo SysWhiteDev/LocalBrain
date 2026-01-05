@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="/public/tailwind.js"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+        * {
+            font-family: "Inter", sans-serif;
+            font-optical-sizing: auto;
+            font-weight: normal;
+            font-style: normal;
+        }
+    </style>
+    <title>LocalBrain v0.0.1</title>
+</head>
+
+<body class="bg-neutral-50 ">
+    <div class="flex flex-col">
+        <div class="flex flex-1">
+            <main class="flex-1 h-full flex-col flex h-screen justify-between p-6">
+                <div class="h-full w-full">
+                    <div class="h-full flex items-center justify-center">
+                        <div class="bg-white shadow-md border xl:min-w-[500px] rounded-xl px-8 pt-6 pb-8 mb-4">
+                            <p class="font-semibold text-4xl text-center">LocalBrain</p>
+                            {% block content %}Hmm.... the page seems empty (?){% endblock %}
+                        </div>
+                    </div>
+                </div>
+                <span class="mx-auto opacity-30 py-5">LocalBrain v0.0.1</span>
+            </main>
+        </div>
+    </div>
+</body>
+</html>

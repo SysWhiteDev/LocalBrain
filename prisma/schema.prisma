@@ -11,6 +11,11 @@ datasource db {
   url      = env("DATABASE_URL")
 }
 
+model Credentials {
+  id Int @id() @default(autoincrement())
+  password String
+}
+
 model Config {
   workerId String @id() @default(uuid())
   workerName String
@@ -18,8 +23,9 @@ model Config {
 
 model Server {
   id Int @id() @default(autoincrement())
-  name String
-  token String 
-  endpoint String
+  name String? 
+  token String? 
+  endpoint String @unique
   isOwner Boolean @default(false)
+  enabled Boolean @default(true)
 }

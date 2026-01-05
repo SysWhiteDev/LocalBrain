@@ -14,7 +14,7 @@ Run a Localbrain Worker that connects to your Localbrain server (dashboard/API),
 - Linux with bash/zsh
 - [Bun](https://bun.sh) 1.2+ installed
 - [Ollama](https://ollama.com/) running locally or reachable over the network
-- Reccomended: NVIDIA GPU and CUDA for hardware accelerated performance
+- Recommended: NVIDIA GPU and CUDA for hardware accelerated performance
 
 ## Configure
 
@@ -22,14 +22,14 @@ Run a Localbrain Worker that connects to your Localbrain server (dashboard/API),
 
 Key settings (sensible defaults are already present):
 
-- `WS_SERVER_URL` — Comma‑separated URLs of your Localbrain server(s). Example:  
-	`WS_SERVER_URL="http://127.0.0.1:5000,http://127.0.0.2:5000"`
 - `OLLAMA_BASE_URL` — Base URL for your Ollama instance. Example:  
 	`OLLAMA_BASE_URL="http://localhost:11434"`
 - `WHISPER_MODEL` — Whisper model to use (downloads automatically on first run). Options:  
 	`large-v3-turbo` (default), `tiny`, `base`, `small`, `medium`, `large`
 - `DATABASE_URL` — SQLite database file path for Prisma. Example:  
 	`DATABASE_URL="file:./database.db"`
+
+NOTE: You can connect to a Localbrain server in the administration dashboard once the worker is running.
 
 ## Start the Worker
 
@@ -48,10 +48,10 @@ bun run start
 bun run dev
 ```
 
-You should see logs like “Starting LocalBrain Worker…” and model or system info. If Ollama isn’t reachable, the worker will exit with an error.
-
 ## First-time pairing with the server
 
-1) Start the worker with the server endpoints configured. It will appear in the server’s Connections page as a pending request.
+1) Start the worker
 
-3) Click Accept in the server UI. The worker will receive a token automatically and become available for Chat and Whisper.
+2) Add the server in the "SecretaryServices" tab
+
+3) Click Accept on the server dashboard. The worker will receive a token automatically and become available for Chat and Whisper.

@@ -1,0 +1,23 @@
+{% extends "auth/base.j2" %}
+{% block content %}
+<p class="text-center opacity-60 mb-6 mt-2">Welcome back, please authenticate.</p>
+<form method="post">
+    <div class="mb-6">
+        <label class="block text-gray-700 text-sm font-bold" for="password">
+            Password
+        </label>
+        <input
+            class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline"
+            id="password" value="{{ password }}" name="password" type="password" placeholder="Enter your password" required>
+        {% if error %}
+            <span class="text-red-500 mt-1 text-sm">{{ error }}</span>
+        {% endif %}
+    </div>
+    <div class="flex items-center justify-between">
+        <button type="submit"
+            class="px-4 py-2 bg-blue-600 text-white rounded-md w-full hover:bg-blue-700 transition-colors font-semibold">
+            Sign in
+        </button>
+    </div>
+</form>
+{% endblock %}
