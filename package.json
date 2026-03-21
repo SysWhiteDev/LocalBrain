@@ -3,6 +3,7 @@
   "module": "index.ts",
   "type": "module",
   "private": true,
+  "license": "AGPL-3.0-only",
   "devDependencies": {
     "@types/bun": "latest",
     "@types/uuid": "^11.0.0",
